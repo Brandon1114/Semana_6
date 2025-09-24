@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B9F1EF3-A0BA-4505-844D-F6A546BCA0A9}|Ejercicio2.pyproj|C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio2\\Ejercicio2.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7B9F1EF3-A0BA-4505-844D-F6A546BCA0A9}|Ejercicio2.pyproj|solutionrelative:Ejercicio2.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ejercicio2.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio2\\Ejercicio2.py",
+              "RelativeDocumentMoniker": "Ejercicio2.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio2\\Ejercicio2.py",
+              "RelativeToolTip": "Ejercicio2.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T17:14:08.519Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32081992-ABA6-42D8-9BDB-0A735F230629}|Ejercicio3.pyproj|C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio3\\Ejercicio3.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{32081992-ABA6-42D8-9BDB-0A735F230629}|Ejercicio3.pyproj|solutionrelative:Ejercicio3.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32081992-ABA6-42D8-9BDB-0A735F230629}|Ejercicio3.pyproj|C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio3\\Ejercicio4||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{32081992-ABA6-42D8-9BDB-0A735F230629}|Ejercicio3.pyproj|solutionrelative:Ejercicio4||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ejercicio4",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio3\\Ejercicio4",
+              "RelativeDocumentMoniker": "Ejercicio4",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio3\\Ejercicio4",
+              "RelativeToolTip": "Ejercicio4",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-24T17:35:07.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ejercicio3.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio3\\Ejercicio3.py",
+              "RelativeDocumentMoniker": "Ejercicio3.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\SEMANA6\\Ejercicio3\\Ejercicio3.py",
+              "RelativeToolTip": "Ejercicio3.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T17:20:51.694Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
